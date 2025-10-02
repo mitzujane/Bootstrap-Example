@@ -1,0 +1,48 @@
+/* Logo styles */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Ganti warna background navbar */
+.navbar {
+  background-color: #2E1A47 !important; /* biru lembut */
+}
+
+/* Ganti warna teks link navbar */
+.navbar .nav-link,
+.navbar-brand {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+  color: #d1d3e2 !important;
+}
+.contact-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .social-icon {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .social-icon:hover {
+            transform: scale(1.2);
+        }
+    body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background-color: #A47DAB;
+    padding: 1rem 0;
+    margin-top: auto;
